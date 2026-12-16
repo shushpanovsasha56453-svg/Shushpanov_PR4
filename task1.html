@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Перевод метров в ярды</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 40px;
+        }
+        .container {
+            background: white;
+            max-width: 450px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        input, button {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background: #2878c8;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+    <script src="task1.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Перевод метров в ярды</h2>
+
+    <form id="taskForm">
+        <label for="meters">Введите длину в метрах:</label>
+        <input type="number" id="meters" min="0"
+               step="any" value="10" required>
+
+        <button type="submit">Рассчитать</button>
+    </form>
+
+    <p id="result">Здесь появится результат</p>
+</div>
+
+</body>
+</html>
