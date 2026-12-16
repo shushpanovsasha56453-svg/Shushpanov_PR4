@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расчёт треугольника</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 40px;
+        }
+        .container {
+            background: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        input, button {
+            width: 90%;
+            padding: 10px;
+            margin: 7px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background: #2878c8;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+    <script src="task2.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Расчёт треугольника</h2>
+
+    <form id="taskForm">
+        <h3>Точка A</h3>
+        <input type="number" id="x1" step="any" value="0" placeholder="X1" required>
+        <input type="number" id="y1" step="any" value="0" placeholder="Y1" required>
+
+        <h3>Точка B</h3>
+        <input type="number" id="x2" step="any" value="4" placeholder="X2" required>
+        <input type="number" id="y2" step="any" value="0" placeholder="Y2" required>
+
+        <h3>Точка C</h3>
+        <input type="number" id="x3" step="any" value="0" placeholder="X3" required>
+        <input type="number" id="y3" step="any" value="3" placeholder="Y3" required>
+
+        <button type="submit">Рассчитать</button>
+    </form>
+
+    <p id="result">Здесь появится результат</p>
+</div>
+
+</body>
+</html>
